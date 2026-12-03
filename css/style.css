@@ -1,0 +1,169 @@
+/* ==============================
+   RÈGLES GÉNÉRALES
+   ============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 1160px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    color: #2c1d27;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+/* ==============================
+   EN-TÊTE DU CV
+   ============================== */
+
+header {
+    background-color: #782221;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 15px 0 10px;
+}
+
+header p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+/* ==============================
+   COORDONNÉES
+   ============================== */
+
+header address {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c1d27;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+header address a {
+    color: #ffffff;
+    text-decoration: none;
+}
+/* Mise en page du contenu principal */
+
+main {
+    display: flex;
+}
+
+/* Colonne de gauche */
+
+aside {
+    width: 30%;
+    background-color: #782420;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Colonne de droite */
+
+#parcours {
+    width: 70%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* Mise en page du contenu principal */
+
+main {
+    display: flex;
+}
+
+/* Colonne de gauche */
+
+aside {
+    width: 30%;
+    background-color: #782420;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Colonne de droite */
+
+#parcours {
+    width: 70%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* Mise en forme des titres des rubriques */
+
+main h2 {
+    background-color: #dbc2a4;
+    color: #782420;
+    padding: 8px 10px;
+    font-size: 22px;
+}
+/* Mise en forme du paragraphe À propos */
+
+aside p {
+    text-align: justify;
+    text-indent: 20px;
+}
+/* Mise en forme des expériences professionnelles */
+
+#parcours article {
+    margin-bottom: 25px;
+}
+
+#parcours h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#parcours article p {
+    margin: 5px 0;
+}
+
+#parcours article ul {
+    padding-left: 20px;
+}
+/* Mise en forme du pied de page */
+
+footer {
+    background-color: #782221;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer small {
+    display: block;
+    margin-top: 15px;
+}
+/* Mise en forme des listes de la colonne de gauche */
+
+aside ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+/* Bordure du CV */
+
+body {
+    border-right: 1px solid #2c1d27;
+}
