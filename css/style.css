@@ -1,3 +1,27 @@
+/* Importation de la police Raleway */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+/* Importation locale de la police Lato */
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/Lato-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/Lato-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/Lato-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
 /* ==============================
    RÈGLES GÉNÉRALES
    ============================== */
@@ -12,9 +36,16 @@ body {
     margin: 0 auto;
     background-color: #ffffff;
     color: #2c1d27;
-    font-family: Arial, sans-serif;
+    font-family: 'Raleway', sans-serif;
     line-height: 1.5;
 }
+
+/* Police des titres du CV */
+
+h1, h2, h3 {
+    font-family: 'Lato', sans-serif;
+}
+
 /* ==============================
    EN-TÊTE DU CV
    ============================== */
@@ -166,4 +197,20 @@ aside ul {
 
 body {
     border-right: 1px solid #2c1d27;
+}
+/* Mise en forme de la photo de profil */
+
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+/* Mise en forme de l'icône GitHub */
+
+footer nav img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
