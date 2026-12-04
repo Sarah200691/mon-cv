@@ -214,3 +214,26 @@ footer nav img {
     height: 40px;
     object-fit: contain;
 }
+/* ==============================
+   EFFETS GRAPHIQUES AU SURVOL
+   ============================== */
+
+/* Soulignement des liens au survol */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Curseur de zoom sur la photo de profil */
+header img:hover {
+    cursor: zoom-in;
+}
+
+/* Réduction de l'opacité de l'icône GitHub */
+footer nav img:hover {
+    opacity: 0.7;
+}
+/* Bordure bordeaux au survol des articles */
+
+#parcours article:hover {
+    border-right: 5px solid #782221;
+}
